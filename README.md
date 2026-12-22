@@ -6,7 +6,7 @@
 ![GitHub stars](https://img.shields.io/github/stars/wsncez.svg?style=social)&nbsp;
 [![GitHub: wsncez](https://img.shields.io/github/followers/wsncez?label=follow&style=social)](https://github.com/wsncez)
 
-## I'm wsncez and Still Alive!
+## I'm wsncez !
 
 Android developer building clean tools and quiet software, focused on simple design, useful features, smooth performance, and code that stays easy to maintain.
 
@@ -17,6 +17,7 @@ Slow and steady, still learning, still building quietly.
 - 📱 **Android**, mostly Kotlin
 - 🛠 **Tools**, simple and useful
 - ☁️ **Built quietly**
+- ⚡ **Focus simple**, useful, smooth
 
 ## Stack
 Android • Kotlin • Tools
