@@ -1,16 +1,27 @@
-## Hi there 👋
+![wsncez](wsncez.jpg)
 
-<!--
-**wsncez/wsncez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm wsncez
 
-Here are some ideas to get you started:
+Android developer building clean tools and quiet software, focused on simple design, useful features, smooth performance, and code that stays easy to maintain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building **Android tools**
+- 🌱 Learning **Kotlin**
+- ⚡ Focus: simple, useful, smooth
+- ☁️ Built quietly
+
+## About
+I build Android apps and tools with clean UI, real features, and lightweight performance.
+
+## Stack
+Android • Kotlin • Tools
+
+## Focus
+- Clean design
+- Useful features
+- Smooth performance
+- Easy maintenance
+
+## Stats
+![Profile views](https://komarev.com/ghpvc/?username=wsncez&label=Profile%20views&color=0e75b6&style=flat)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=wsncez&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wsncez&layout=compact&theme=tokyonight)
