@@ -20,13 +20,23 @@ Slow and steady, still learning, still building quietly.
 - ⚡ **Focus simple**, useful, smooth
 
 ## Stack
-Android • Kotlin • Tools
+📱 Android Developer | Kotlin
+
+🛠 Jetpack Compose | MVVM | Clean Architecture
+
+☁️ Firebase | Room | Retrofit
+
+<p align="center">
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+</p>
 
 ```kotlin
 fun main() {
-    try { buildAndroidTools() }
-    catch (e: Exception) { println("Fix quietly") }
-    finally { println("Works on my phone") }
+    println("wsncez Tools")
 }
 ```
 
