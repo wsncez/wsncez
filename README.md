@@ -3,6 +3,7 @@
 # Hi Folks! <img src="https://c.tenor.com/Wx9IEmZZXSoAAAAj/hi.gif" width="35px" height="35px" />
 
 ![Profile Viewer](https://komarev.com/ghpvc/?username=wsncez&label=Profile%20views&color=0e75b6&style=flat)&nbsp;
+![License](https://img.shields.io/badge/License-Apache--2.0-blue) ![Android](https://img.shields.io/badge/Android-Kotlin-green)
 ![GitHub stars](https://img.shields.io/github/stars/wsncez.svg?style=social)&nbsp;
 [![GitHub: wsncez](https://img.shields.io/github/followers/wsncez?label=follow&style=social)](https://github.com/wsncez)
 
@@ -40,7 +41,7 @@ fun main() {
 }
 ```
 
-> Status: works.
+> Status: it works.
 
 # 📈 Github Statistic
 
@@ -50,4 +51,3 @@ fun main() {
 </div>
 
 <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=wsncez&theme=algolia&hide_border=true">
-
